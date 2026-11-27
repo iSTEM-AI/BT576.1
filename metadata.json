@@ -1,0 +1,6 @@
+{
+  "name": "Debug Quest: The Missing Number",
+  "description": "An interactive Java debugging adventure for Grade 10 and AP Computer Science A learners set in a fictional AI chip factory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
